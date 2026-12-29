@@ -5,6 +5,7 @@ source "https://rubygems.org"
 ruby RUBY_VERSION
 
 gem "base64"
+gem "bigdecimal"
 gem "csv"
 gem "jekyll", "4.4.1"
 gem "nokogiri"
