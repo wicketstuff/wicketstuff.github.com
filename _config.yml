@@ -31,7 +31,7 @@ kramdown:
 # (Wicket 14, July 2027), it becomes "lts" and the old LTS moves to "ended".
 releases:
   lts:
-    version: 10.12.0
+    version: 10.13.0
     wicket: "10"
     java: "17"
     servlet: Jakarta EE 10 (Servlet 6.0)
@@ -39,7 +39,7 @@ releases:
     supported_until: July 2027
     until_release: 14.0.0
   current:
-    version: 11.0.0
+    version: 11.1.0
     wicket: "11"
     java: "21"
     servlet: Jakarta EE 11 (Servlet 6.1)
